@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "title": "Design System: Tiziano Cappai",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#fff",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#999999",
+          "#bababa",
+          "#dcdcdc",
+          "#ffffff"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1a1a1a",
+        "tonalRamp": [
+          "#1a1a1a",
+          "#333333",
+          "#4d4d4d",
+          "#666666",
+          "#808080",
+          "#a6a6a6",
+          "#cccccc",
+          "#f2f2f2"
+        ]
+      },
+      "hyperlink-blue": {
+        "role": "primary",
+        "displayName": "Hyperlink Blue",
+        "canonical": "#0645ad",
+        "tonalRamp": [
+          "#021a42",
+          "#042a6b",
+          "#0645ad",
+          "#2f66c8",
+          "#5a88d8",
+          "#8aabe6",
+          "#bcd0f2",
+          "#e8effb"
+        ]
+      },
+      "visited-violet": {
+        "role": "secondary",
+        "displayName": "Visited Violet",
+        "canonical": "#5a2d91",
+        "tonalRamp": [
+          "#1f0f33",
+          "#3b1d5f",
+          "#5a2d91",
+          "#7a4fb0",
+          "#9a75c6",
+          "#bb9fdb",
+          "#dacbed",
+          "#f3edf9"
+        ]
+      },
+      "night-paper": {
+        "role": "neutral",
+        "displayName": "Night Paper",
+        "canonical": "#121212",
+        "tonalRamp": [
+          "#121212",
+          "#262626",
+          "#404040",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#999999",
+          "#bababa",
+          "#dcdcdc"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#e6e6e6",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#5c5c5c",
+          "#7a7a7a",
+          "#999999",
+          "#bababa",
+          "#d0d0d0",
+          "#e6e6e6"
+        ]
+      },
+      "night-hyperlink-blue": {
+        "role": "primary",
+        "displayName": "Hyperlink Blue (dark theme)",
+        "canonical": "#8ab4f8",
+        "tonalRamp": [
+          "#0d2550",
+          "#1a3f80",
+          "#2f5fb0",
+          "#4f80d6",
+          "#6c9bea",
+          "#8ab4f8",
+          "#b5cffb",
+          "#e3edfe"
+        ]
+      },
+      "night-visited-violet": {
+        "role": "secondary",
+        "displayName": "Visited Violet (dark theme)",
+        "canonical": "#c58af9",
+        "tonalRamp": [
+          "#2e0f4d",
+          "#4d1e7d",
+          "#6f33aa",
+          "#9152d4",
+          "#ad6eec",
+          "#c58af9",
+          "#dcb8fb",
+          "#f3e6fe"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The single h1 of each page."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "h2: the sections of a page."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "h3: one item inside a section; body size, bold."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs and lists, in a column of at most 65ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "The footer: last updated date and language switch."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Link",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "Every link: Hyperlink Blue, always underlined, focus outline in the current colour.",
+      "html": "<p class=\"ds-text\">Read the <a class=\"ds-link\" href=\"#\">Career</a> page.</p>",
+      "css": ".ds-text { font-family: ui-serif, Georgia, serif; font-size: 1.125rem; line-height: 1.6; color: #1a1a1a; } .ds-link { color: #0645ad; text-decoration: underline; } .ds-link:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; } @media (prefers-color-scheme: dark) { .ds-text { color: #e6e6e6; } .ds-link { color: #8ab4f8; } }"
+    },
+    {
+      "name": "Visited Link",
+      "kind": "custom",
+      "refersTo": "link-visited",
+      "description": "A link already followed: Visited Violet.",
+      "html": "<p class=\"ds-text\">You already read the <a class=\"ds-link-visited\" href=\"#\">Projects</a> page.</p>",
+      "css": ".ds-text { font-family: ui-serif, Georgia, serif; font-size: 1.125rem; line-height: 1.6; color: #1a1a1a; } .ds-link-visited { color: #5a2d91; text-decoration: underline; } .ds-link-visited:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; } @media (prefers-color-scheme: dark) { .ds-text { color: #e6e6e6; } .ds-link-visited { color: #c58af9; } }"
+    },
+    {
+      "name": "Homepage Link List",
+      "kind": "nav",
+      "refersTo": "page",
+      "description": "The only navigation: a plain bulleted list of links on the homepage.",
+      "html": "<div class=\"ds-page\"><h1 class=\"ds-h1\">Tiziano Cappai, Senior Frontend Developer</h1><p>Frontend architecture, React/Angular/Vue, and AI-assisted engineering. Rome, Italy.</p><ul><li><a class=\"ds-link\" href=\"#\">Projects</a></li><li><a class=\"ds-link\" href=\"#\">Career</a></li><li><a class=\"ds-link\" href=\"#\">CV (PDF)</a></li></ul></div>",
+      "css": ".ds-page { max-width: 65ch; margin: 0 auto; padding: 1.5rem 1rem; background: #fff; color: #1a1a1a; font-family: ui-serif, Georgia, serif; font-size: 1.125rem; line-height: 1.6; } .ds-h1 { font-size: 1.5rem; line-height: 1.3; } .ds-link { color: #0645ad; text-decoration: underline; } .ds-link:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; } @media (prefers-color-scheme: dark) { .ds-page { background: #121212; color: #e6e6e6; } .ds-link { color: #8ab4f8; } }"
+    },
+    {
+      "name": "Footer",
+      "kind": "custom",
+      "refersTo": "footer",
+      "description": "Label size, 3rem below the content: last updated month and the other-language link.",
+      "html": "<footer class=\"ds-footer\"><p>Last updated: December 2026</p><p><a class=\"ds-link\" href=\"#\" lang=\"it\">Italiano</a></p></footer>",
+      "css": ".ds-footer { margin-top: 3rem; font-family: ui-serif, Georgia, serif; font-size: 1rem; line-height: 1.6; color: #1a1a1a; } .ds-link { color: #0645ad; text-decoration: underline; } .ds-link:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; } @media (prefers-color-scheme: dark) { .ds-footer { color: #e6e6e6; } .ds-link { color: #8ab4f8; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Plain Page",
+    "overview": "The site is a plain HTML page, chosen on purpose. The browser does its job, and the stylesheet only makes reading comfortable: a serif from the operating system, a text column of readable width, link colours with strong contrast, and dark mode that follows the system. Nothing else is added. The lack of styling is the design: it shows that the site is light and fast, and puts the content in front.\n\nPages are a single column of text in reading order: heading, paragraphs, lists of links. Hierarchy comes from a short heading scale and from document structure, not from colour, boxes or spacing systems. The reference is berkshirehathaway.com: text first, links instead of decoration. It is an inspiration, never a copy.\n\nThe whole stylesheet is a few lines, inlined in every page. Every proposed visual addition must justify itself against that number.",
+    "keyCharacteristics": [
+      "One column of text, 65 characters wide, centred.",
+      "The serif of the operating system; no web fonts.",
+      "Blue underlined links, violet when visited: the conventions of the web, not a brand palette.",
+      "Light and dark themes follow `prefers-color-scheme`; there is no toggle.",
+      "No motion, shadows, borders, rounded corners or containers."
+    ],
+    "rules": [
+      {
+        "name": "The Link-Only Colour Rule",
+        "body": "Colour other than ink means \"this is a link\". Do not use the blues or violets for headings, emphasis or decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The 7:1 Rule",
+        "body": "Any new colour pair for text must reach 7:1 contrast in both themes, as the current ones do.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "One family, from the system, for everything. Hierarchy comes from size and weight only.",
+        "section": "typography"
+      },
+      {
+        "name": "The Descending Heading Rule",
+        "body": "Every heading level is smaller than the one above it, or the same size and lighter; never larger. A new heading style must fit between the existing steps.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Box Rule",
+        "body": "Content is never placed in a card, box or panel. No border, background fill, shadow or rounded corner groups content: headings, paragraphs and lists do it.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Proximity Rule",
+        "body": "Things that belong together sit closer than things that do not. Group with spacing first; if spacing is not enough, the structure is wrong, and a box will not fix it.",
+        "section": "layout"
+      }
+    ],
+    "dos": [
+      "Do use semantic HTML (`h1`–`h3`, `p`, `ul`, `section`, `article`) and let the browser style it.",
+      "Do keep the text column at 65ch and the body at 1.125rem / 1.6.",
+      "Do keep links underlined, in Hyperlink Blue, and visited links in Visited Violet.",
+      "Do define every new colour for both themes and check it reaches 7:1.",
+      "Do keep the visible focus outline (2px solid currentColor, 2px offset)."
+    ],
+    "donts": [
+      "Don't put content in cards or boxes: no borders, backgrounds, shadows or rounded corners around groups of content.",
+      "Don't load web fonts or add a second font family.",
+      "Don't add animations or transitions (the test suite fails on them).",
+      "Don't use the link colours for anything that is not a link.",
+      "Don't add an external stylesheet; the CSS stays inlined in the page."
+    ]
+  }
+}
