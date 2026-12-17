@@ -41,6 +41,7 @@ export interface UiStrings {
     repo: string;
     demo: string;
     site: string;
+    download: string;
   };
   career: {
     title: string;
@@ -84,7 +85,7 @@ export const ui: Record<Lang, UiStrings> = {
     projects: {
       title: "Projects, Tiziano Cappai",
       description:
-        "Projects by Tiziano Cappai, Senior Frontend Developer: a pension fund analysis app, a psychologist's website and client work by industry sector.",
+        "Projects by Tiziano Cappai, Senior Frontend Developer: a pension fund analysis app, a desktop app for personal finances, a psychologist's website and client work by industry sector.",
       heading: "Projects",
       personalHeading: "Personal projects",
       clientWorkHeading: "Client work",
@@ -92,9 +93,10 @@ export const ui: Record<Lang, UiStrings> = {
       repo: "Code",
       demo: "Live demo",
       site: "Website",
+      download: "Download",
     },
     career: {
-      title: "Career: Tiziano Cappai, Senior Frontend Developer",
+      title: "Career, Tiziano Cappai",
       description:
         "Career of Tiziano Cappai, Senior Frontend Developer at Accenture in Rome: work experience, skills, education and languages.",
       heading: "Career",
@@ -135,7 +137,7 @@ export const ui: Record<Lang, UiStrings> = {
     projects: {
       title: "Progetti, Tiziano Cappai",
       description:
-        "Progetti di Tiziano Cappai, Senior Frontend Developer: un'app per analizzare i fondi pensione, il sito di una psicologa e i lavori per clienti, per settore.",
+        "Progetti di Tiziano Cappai, Senior Frontend Developer: un'app per analizzare i fondi pensione, un'app desktop per le finanze personali, il sito di una psicologa e i lavori per clienti, per settore.",
       heading: "Progetti",
       personalHeading: "Progetti personali",
       clientWorkHeading: "Lavori per clienti",
@@ -143,9 +145,10 @@ export const ui: Record<Lang, UiStrings> = {
       repo: "Codice",
       demo: "Demo",
       site: "Sito web",
+      download: "Scarica",
     },
     career: {
-      title: "Carriera: Tiziano Cappai, Senior Frontend Developer",
+      title: "Carriera, Tiziano Cappai",
       description:
         "Carriera di Tiziano Cappai, Senior Frontend Developer in Accenture a Roma: esperienze di lavoro, competenze, formazione e lingue.",
       heading: "Carriera",

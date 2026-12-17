@@ -3,6 +3,7 @@
 //
 // REVIEW (Tiziano): agent-drafted, to review before going live:
 // - the cagr-fund-pension description in both languages (drafted from the project README);
+// - the personal-finance description in both languages (drafted from the project README);
 // - the francescaauriemma.it description in both languages (drafted from the live site; add the stack if wanted);
 // - the stack of each client-work line (the CV gives stacks per role, not per sector);
 // - every Italian string.
@@ -14,8 +15,8 @@ export interface PersonalProject {
   /** Omitted when the code is not public (e.g. a site built for someone else). */
   repo?: string;
   url: string;
-  /** How the link to `url` is labelled: a demo of a personal tool, or a live site. */
-  urlKind: "demo" | "site";
+  /** How the link to `url` is labelled: a demo of a personal tool, a live site, or the downloads of a desktop app. */
+  urlKind: "demo" | "site" | "download";
 }
 
 /** One anonymized client engagement: industry sector, Tiziano's role, stack. */
@@ -35,6 +36,14 @@ const cagrFundPension = {
   repo: "https://github.com/tizianocappai/cagr-fund-pension",
   url: "https://gennarofondopensione.vercel.app",
   urlKind: "demo",
+} as const;
+
+// A desktop app with no web demo: the link goes to its GitHub Releases, where the installers are.
+const personalFinance = {
+  name: "personal-finance",
+  repo: "https://github.com/tizianocappai/personal-finance",
+  url: "https://github.com/tizianocappai/personal-finance/releases/latest",
+  urlKind: "download",
 } as const;
 
 // Built by Tiziano for Francesca Auriemma, who is credited publicly in the site's footer.
@@ -59,6 +68,11 @@ export const projects: Record<Lang, ProjectsContent> = {
           "A browser-only app for members of Italian pension funds (Fondo Cometa, Fondo Fonte): from the fund portal's transaction export it computes the real annual growth rate (XIRR), compares the fund with TFR net of tax, and runs a 10,000-path Monte Carlo simulation for retirement planning. No data leaves the browser. React, TypeScript, Vite, Recharts.",
       },
       {
+        ...personalFinance,
+        description:
+          "A local-first desktop app for keeping personal accounts once a month: you record income and expenses, read the yearly summary and track net worth month by month. Data stays in a SQLite file on your computer: no account, no cloud, works offline. Tauri, Rust, SQLite, React, TypeScript.",
+      },
+      {
         ...francescaAuriemma,
         description:
           "The professional website of Francesca Auriemma, a psychologist in Rome: a single page presenting her, her services, her approach and FAQs, with a call to book a first consultation. Designed and built end to end.",
@@ -80,6 +94,11 @@ export const projects: Record<Lang, ProjectsContent> = {
         ...cagrFundPension,
         description:
           "Un'app che funziona interamente nel browser, per chi aderisce a un fondo pensione italiano (Fondo Cometa, Fondo Fonte): dall'export dei movimenti del portale del fondo calcola il rendimento annuo reale (XIRR), confronta il fondo con il TFR al netto delle tasse ed esegue una simulazione Monte Carlo su 10.000 scenari per pianificare la pensione. Nessun dato lascia il browser. React, TypeScript, Vite, Recharts.",
+      },
+      {
+        ...personalFinance,
+        description:
+          "Un'app desktop per tenere da soli i conti personali, una volta al mese: registri entrate e uscite, leggi il riepilogo annuale e segui il patrimonio mese per mese. I dati restano in un file SQLite sul tuo computer: niente account, niente cloud, funziona offline. Tauri, Rust, SQLite, React, TypeScript.",
       },
       {
         ...francescaAuriemma,

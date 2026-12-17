@@ -29,6 +29,17 @@ describe.each(cases)("Projects page ($lang)", ({ lang, home, route, linkText }) 
     expect(hrefs).toContain("https://gennarofondopensione.vercel.app");
   });
 
+  it("links personal-finance to its repo and its downloads", () => {
+    const article = main
+      .querySelectorAll("section#personal-projects article")
+      .find((a) => a.querySelector("h3")?.text.trim() === "personal-finance")!;
+    const hrefs = article.querySelectorAll("a").map((a) => a.getAttribute("href"));
+    expect(hrefs).toEqual([
+      "https://github.com/tizianocappai/personal-finance",
+      "https://github.com/tizianocappai/personal-finance/releases/latest",
+    ]);
+  });
+
   it("links francescaauriemma.it to the live site, without a code link", () => {
     const article = main
       .querySelectorAll("section#personal-projects article")

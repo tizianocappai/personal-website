@@ -8,5 +8,5 @@ export const siteData: { lastUpdated: YearMonth } = {
    * When the content last changed, shown in every page footer as "Last updated".
    * Bump it whenever you edit content (src/data/, src/i18n/ui.ts, the CV PDF): a deploy alone does not change it.
    */
-  lastUpdated: "2026-11",
+  lastUpdated: "2026-12",
 };

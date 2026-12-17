@@ -22,13 +22,14 @@ const { personal, clientWork } = projects[lang];
         <article>
           <h3>{p.name}</h3>
           <p>{p.description}</p>
+          {/* Each accessible name starts with the visible label and adds the project, so the link makes sense out of context. */}
           <p>
             {p.repo && (
               <>
-                <a href={p.repo}>{t.repo}</a> ·{" "}
+                <a href={p.repo} aria-label={`${t.repo}: ${p.name}`}>{t.repo}</a> ·{" "}
               </>
             )}
-            <a href={p.url}>{t[p.urlKind]}</a>
+            <a href={p.url} aria-label={`${t[p.urlKind]}: ${p.name}`}>{t[p.urlKind]}</a>
           </p>
         </article>
       ))
