@@ -66,6 +66,14 @@ const lastUpdated = new Intl.DateTimeFormat(ui[lang].locale, { month: "long", ye
   </head>
   <body>
     <Analytics />
+    {
+      // Every page except the homepage opens with the name, linking home. The not-found page has its own home links.
+      route && route !== "home" && (
+        <p>
+          <a href={localizedPath(lang, "home")}>{profile.name}</a>
+        </p>
+      )
+    }
     <main>
       <slot />
     </main>
