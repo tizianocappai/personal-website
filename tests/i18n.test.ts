@@ -112,6 +112,14 @@ describe("hosting config", () => {
     const vercel = await readFile(new URL("../vercel.json", import.meta.url), "utf8");
     expect(vercel.toLowerCase()).not.toContain("accept-language");
   });
+
+  // Without it Vercel serves /projects and /projects/ both with 200: two URLs for one page.
+  // With it, /projects answers 308 to /projects/, the URL that canonical, hreflang and the sitemap use.
+  it("redirects page URLs to their trailing-slash form", async () => {
+    const { readFile } = await import("node:fs/promises");
+    const vercel = JSON.parse(await readFile(new URL("../vercel.json", import.meta.url), "utf8"));
+    expect(vercel.trailingSlash).toBe(true);
+  });
 });
 
 describe("English homepage", () => {
