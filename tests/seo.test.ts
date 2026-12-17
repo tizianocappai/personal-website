@@ -30,6 +30,7 @@ describe.each(["/", "/it/"])("structured data on homepage %s", (route) => {
     expect(person).toEqual({
       "@context": "https://schema.org",
       "@type": "Person",
+      "@id": `${site}/#person`,
       name: "Tiziano Cappai",
       jobTitle: "Senior Frontend Developer",
       url: `${site}${route}`,

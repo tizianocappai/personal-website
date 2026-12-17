@@ -13,9 +13,11 @@ const { lang } = Astro.props;
 const t = ui[lang].home;
 const mailto = `mailto:${profile.email}`;
 // JSON-LD Person: lets search engines tie the site, LinkedIn and GitHub to one entity.
+// The @id is the same on both homepages, so the English and Italian pages describe one person, not two.
 const person = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": absoluteUrl("/#person", Astro.site),
   name: profile.name,
   jobTitle: profile.jobTitle,
   url: absoluteUrl(localizedPath(lang, "home"), Astro.site),
