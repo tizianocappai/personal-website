@@ -28,8 +28,8 @@ settings need changing by hand.
 
 ## 1. Enable Vercel Web Analytics (done)
 
-Analytics is on and `/_vercel/insights/script.js` returns JavaScript. Every page loads it through the
-`<Analytics />` component from `@vercel/analytics` in `src/layouts/Base.astro` (cookieless, no banner needed).
+Analytics is on and `/_vercel/insights/script.js` returns JavaScript. Every page loads it with a deferred
+`<script src="/_vercel/insights/script.js">` tag in `src/layouts/Base.astro` (cookieless, no banner needed).
 Vercel only serves that file while Analytics is on for the project: if it is ever turned off, the script returns 404
 and the browser logs a console error (which also costs the Lighthouse Best Practices score).
 

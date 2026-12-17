@@ -8,7 +8,6 @@ import { languages, ui, type Lang } from "../i18n/ui";
 import { absoluteUrl, alternates, localizedPath, type RouteKey } from "../i18n/routes";
 import { profile } from "../data/profile";
 import { siteData } from "../data/site";
-import Analytics from "@vercel/analytics/astro";
 
 interface Props {
   lang: Lang;
@@ -62,10 +61,14 @@ const lastUpdated = new Intl.DateTimeFormat(ui[lang].locale, { month: "long", ye
         <meta name="robots" content="noindex" />
       )
     }
+    {
+      // Vercel Web Analytics (cookieless), loaded directly: Vercel serves the script and it tracks page views on its
+      // own. The @vercel/analytics component would inline ~3 KB of loader in every page to inject this same tag.
+    }
+    <script is:inline defer src="/_vercel/insights/script.js"></script>
     <slot name="head" />
   </head>
   <body>
-    <Analytics />
     {
       // Every page except the homepage opens with the name, linking home. The not-found page has its own home links.
       route && route !== "home" && (
