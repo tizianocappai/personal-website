@@ -85,7 +85,7 @@ export const ui: Record<Lang, UiStrings> = {
     projects: {
       title: "Projects, Tiziano Cappai",
       description:
-        "Projects by Tiziano Cappai, Senior Frontend Developer: a pension fund analysis app, a desktop app for personal finances, a psychologist's website and client work by industry sector.",
+        "Projects by Tiziano Cappai, Senior Frontend Developer: a pension fund analysis app, a desktop app for personal finances, Claude Code prompts for an LLM-maintained wiki, a psychologist's website and client work by industry sector.",
       heading: "Projects",
       personalHeading: "Personal projects",
       clientWorkHeading: "Client work",
@@ -137,7 +137,7 @@ export const ui: Record<Lang, UiStrings> = {
     projects: {
       title: "Progetti, Tiziano Cappai",
       description:
-        "Progetti di Tiziano Cappai, Senior Frontend Developer: un'app per analizzare i fondi pensione, un'app desktop per le finanze personali, il sito di una psicologa e i lavori per clienti, per settore.",
+        "Progetti di Tiziano Cappai, Senior Frontend Developer: un'app per analizzare i fondi pensione, un'app desktop per le finanze personali, dei prompt per Claude Code per un wiki mantenuto da un LLM, il sito di una psicologa e i lavori per clienti, per settore.",
       heading: "Progetti",
       personalHeading: "Progetti personali",
       clientWorkHeading: "Lavori per clienti",
